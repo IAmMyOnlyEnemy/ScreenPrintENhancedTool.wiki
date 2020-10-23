@@ -1,0 +1,1 @@
+This page should contain information on how to use the Print Screen Tab of the application
